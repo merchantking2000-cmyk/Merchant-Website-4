@@ -1,0 +1,12 @@
+{
+  "name": "Merchant — Reggae & Dancehall Artist",
+  "short_name": "Merchant",
+  "description": "Official website for Merchant · Anthera Music · ONErpm",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050403",
+  "theme_color": "#050403",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

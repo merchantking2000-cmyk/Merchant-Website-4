@@ -1,0 +1,41 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    { "source": "/epk", "destination": "/press", "permanent": false },
+    { "source": "/booking", "destination": "/contact", "permanent": false },
+    { "source": "/sync", "destination": "/press", "permanent": false },
+    { "source": "/fanclub", "destination": "/support", "permanent": false },
+    { "source": "/subscribe", "destination": "/signup", "permanent": false },
+    { "source": "/listen", "destination": "/music", "permanent": false },
+    { "source": "/watch", "destination": "/videos", "permanent": false },
+    { "source": "/album", "destination": "/music", "permanent": false },
+    { "source": "/strangephilosophy", "destination": "/music", "permanent": false },
+    { "source": "/music/found-love", "destination": "/music/found-love", "permanent": false },
+    { "source": "/music/repatriation", "destination": "/music/repatriation", "permanent": false },
+    { "source": "/music/brighter-days", "destination": "/music/brighter-days", "permanent": false },
+    { "source": "/music/vision-this-morning", "destination": "/music/vision-this-morning", "permanent": false },
+    { "source": "/music/jah-is-king", "destination": "/music/jah-is-king", "permanent": false },
+    { "source": "/music/through-the-ghetto", "destination": "/music/through-the-ghetto", "permanent": false },
+    { "source": "/music/struggle-is-real", "destination": "/music/struggle-is-real", "permanent": false },
+    { "source": "/music/strange-philosophy", "destination": "/music/strange-philosophy", "permanent": false },
+    { "source": "/music/stop-the-world", "destination": "/music/stop-the-world", "permanent": false }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=(), interest-cohort=()" },
+        { "key": "X-DNS-Prefetch-Control", "value": "on" }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    }
+  ]
+}
